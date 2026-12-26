@@ -1,0 +1,21 @@
+# File hệ thống & trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+
+# File tạm, log, bản nháp Word
+*.log
+~$*.docx
+~$*.doc
+*.tmp
+
+# Biến môi trường / khóa cấu hình (nếu có tách riêng)
+.env
+.env.*
+config.local.js
+
+# Thư mục phụ thuộc (nếu có)
+node_modules/
+dist/
