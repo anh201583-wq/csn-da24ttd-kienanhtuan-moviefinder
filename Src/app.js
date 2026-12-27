@@ -579,3 +579,12 @@ async function khoiDong() {
   taiPhimNoiBat();            // lỗi (nếu có) hiện kèm nút "Thử lại"
 }
 khoiDong();
+
+/* ================= LIÊN KẾT CHÂN TRANG ================= */
+// Bấm mục đang xem thì hash không đổi (không có hashchange) nên trang đứng yên ở cuối: cuộn mượt lên đầu
+document.querySelectorAll('.site-footer a[href^="#"]').forEach((a) => {
+  a.addEventListener("click", () => {
+    const dich = a.getAttribute("href");
+    if (location.hash === dich || (!location.hash && dich === "#home")) window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
