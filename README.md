@@ -12,7 +12,7 @@
 - `Src/`: Mã nguồn HTML5, CSS3, Bootstrap và JavaScript
 - `Thesis/`: Báo cáo đồ án chính (.docx, .pdf)
 - `README.md`: Tài liệu giới thiệu và hướng dẫn sử dụng
-- `.gitignore`: Danh sách file/thư mục loại trừ khỏi Git
+
 
 ## Chức năng chính
 - Tìm kiếm phim theo từ khóa và lọc theo thể loại, năm phát hành, điểm đánh giá
